@@ -1,0 +1,32 @@
+# Бинарники Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Папки для билдов
+/bin/
+build/
+dist/
+
+# Кэш и временные файлы
+*.log
+*.tmp
+*.cache
+
+# Go coverage
+coverage.out
+*.coverprofile
+
+# IDE/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Docker / Env
+.env
+docker-data/
